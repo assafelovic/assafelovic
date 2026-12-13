@@ -18,7 +18,7 @@ You can find me at [assafe.com](https://assafe.com), on [X](https://x.com/assaf_
 <h3><a href="https://github.com/ora/ax">ora/ax</a></h3>
 <p>Score any site's agent readiness from your terminal or CI. The open source command line tool for Ora.</p>
 <a href="https://github.com/ora/ax/stargazers"><img src="https://img.shields.io/badge/%E2%98%85%2035-24292F?style=for-the-badge&logo=github&logoColor=white" alt="ora/ax stars"/></a>
-<a href="https://github.com/ora/ax/forks"><img src="https://img.shields.io/badge/5-24292F?style=for-the-badge&logo=git&logoColor=white" alt="ora/ax forks"/></a>
+<a href="https://github.com/ora/ax/forks"><img src="https://img.shields.io/badge/6-24292F?style=for-the-badge&logo=git&logoColor=white" alt="ora/ax forks"/></a>
 </td>
 </tr>
 <tr>
